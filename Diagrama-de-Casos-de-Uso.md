@@ -1,3 +1,4 @@
 Diagrama de casos de uso do projeto:
 
-<img width="529" height="441" alt="casos de uso drawio" src="https://github.com/user-attachments/assets/373fdfe1-fa76-4ef9-80b6-cb3c6c475b8b" />
+![casos de uso](https://github.com/user-attachments/assets/e7a10cea-b230-41b8-b2d1-a0430c627036)
+
