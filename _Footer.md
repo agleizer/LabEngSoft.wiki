@@ -1,6 +1,9 @@
 ---
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0f359db5-4cb7-40d6-8c05-2b2e1f00155e" alt="Logo Mackenzie" width="120"><br>
+  
+<img width="100" height="30" alt="mackenzie-logo" src="https://github.com/user-attachments/assets/41c2f3b6-71f0-4451-addb-eaf83ed2aace" />
+
+<br>
   <strong>Feito com amor (ou esforço) @ FCI</strong><br>
   <em>© 2025 </em>
 </p>
