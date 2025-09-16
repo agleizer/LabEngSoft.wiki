@@ -11,6 +11,6 @@ Para buscar mais informações, favor consultar opções na seleção de página
 |---------------------------|
 | Alan Gleizer              |
 | Caio Vinicius Corsini     |
-| Felipe Konichi            |
+| Felipe Konishi            |
 | Gilberto de Melo          |
 
